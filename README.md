@@ -1,2 +1,2 @@
 # Taskflow---Advanced-Todo-App
-A sleek, feature-rich todo app built with vanilla HTML, CSS &amp; JavaScript. Supports task filtering, progress tracking, theme toggling, and persistent storage.
+Taskflow is an advanced todo web app built with pure HTML, CSS, and JavaScript. It features a dark/light theme toggle, real-time progress tracking, task filtering (All / Active / Done), completion stats, and a clean minimal UI — all without any libraries or frameworks.
